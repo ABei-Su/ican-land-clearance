@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 232" role="img" aria-label="Land Clearance">
+<title>Land Clearance</title>
+<style>:root{--bg:#0c1928;--ink:#f5f8fc;--accent:#E3DC75}
+.bg,.face{fill:var(--bg,#0c1928)} .accent,.solid{fill:var(--accent,#E3DC75)} .line{stroke:var(--accent,#E3DC75)} .title{fill:var(--ink,#f5f8fc)}</style>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="accent" opacity=".23"/></pattern></defs>
+<rect width="1100" height="232" rx="20" class="bg"/>
+<rect x="610" y="12" width="472" height="208" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><rect x="49" y="43" width="26" height="4" class="accent"/>
+<text x="90" y="51" class="accent" font-size="16" font-weight="bold" letter-spacing="3">ROBOTICS</text>
+<text x="46" y="135" class="title" font-weight="bold" font-size="68" letter-spacing="-2">Land Clearance</text>
+<text x="50" y="188" class="accent" font-family="Consolas,monospace" font-size="21" letter-spacing="1.5">ROS 2 HUMBLE   /   GAZEBO 11</text></g>
+<g transform="translate(847 116)" fill="none" class="line" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-154 69V-68H-59M-14 -68H150V-7M150 27V68H45M3 68H-68V12H-117M-23 -68V-6H71V26" opacity=".5" stroke-width="6"/><path d="M-123 44L-123 -38H-54V-23L-23 30H15L103 42V-35H22" stroke-dasharray="6 7"/><circle cx="-123" cy="44" r="6" class="solid"/><circle cx="-123" cy="-38" r="6" class="solid"/><circle cx="-23" cy="30" r="6" class="solid"/><circle cx="103" cy="42" r="6" class="solid"/><circle cx="22" cy="-35" r="6" class="solid"/></g></svg>
