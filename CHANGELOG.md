@@ -1,5 +1,10 @@
 # Changelog
 
+## 待发布
+
+- 检查 ZIP 原始成员名，在 Windows 上也拒绝含反斜杠的路径。
+- 区分仓库内验证脚本和作者工作站上的外部文件。
+
 ## Unreleased
 - Propagate local rehearsal child failures, signal exits and timeouts after saving results; add four script-level regressions. Submission files are unchanged.
 - Rehearsed the current uploaded-format archive and launcher in a fresh Linux workspace: run 4331ee791c7c completed in 221.9 simulation seconds. Preserve each rehearsal in a separate timestamped directory and reuse the local clock-restoring lock wrapper.

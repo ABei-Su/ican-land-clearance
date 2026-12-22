@@ -28,6 +28,11 @@ class SubmissionIntegrityTests(unittest.TestCase):
             warnings.simplefilter('ignore', UserWarning)
             with zipfile.ZipFile(self.out/'src.zip', 'w') as archive:
                 for name, content in entries:
+                    # ZipInfo normalizes backslashes on Windows. Keep the raw test name.
+                    if isinstance(name, str) and '\\' in name:
+                        info = zipfile.ZipInfo(name)
+                        info.filename = name
+                        name = info
                     archive.writestr(name, content)
 
     def test_current_archive_passes(self):

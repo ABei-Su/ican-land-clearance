@@ -20,7 +20,7 @@ def validate_submission(root):
     with zipfile.ZipFile(root/'deliverables/src.zip') as archive:
         seen = set()
         for item in archive.infolist():
-            name = item.filename
+            name = item.orig_filename  # Inspect before Windows separator normalization.
             if (not name.startswith('src/land_clearance/') or '\\' in name
                     or any(part in ('', '.', '..') or ':' in part for part in name.split('/'))):
                 raise ValueError(f'Invalid archive path: {name}')
